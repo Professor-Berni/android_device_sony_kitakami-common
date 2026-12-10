@@ -173,3 +173,6 @@ is_expressive_design_enabled=true
 # Performance tweaks
 ro.sys.fw.bg_apps_limit=32
 ro.config.max_starting_bg=8
+# ext4 project quota (RO_COMPAT 0x2000) needs kernel >= 4.4; the 3.10 kernel
+# rejects adopted-storage mounts with "unsupported optional features (2000)".
+ro.vold.projid_quotas=false
